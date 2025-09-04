@@ -9,7 +9,7 @@ function Navbar() {
       <div className="navbar-logo">
         <img src={logo} alt="logo" />
         <div className="navbar-title">
-          <div className="capstone-title">CAPSTONE PROJECT GROUP 2</div>
+          <div className="capstone-title">EZEKIEL HEWARD COFIE PROJECT</div>
           <h2>KNUST Symptom Checker AI Project</h2>
         </div>
       </div>
